@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>404 · Matter not found — Laura Tripaldi</title>
+    <!-- Resolve assets from the site root even on deeply nested missing URLs. -->
+    <script>
+      if (location.protocol !== "file:") {
+        const base = document.createElement("base");
+        base.href = "/";
+        document.head.append(base);
+      }
+    </script>
+    <link rel="icon" href="mercury.svg" />
+    <style>
+      @font-face {
+        font-family: Plex;
+        src: url(plex.woff2);
+        font-display: swap;
+      }
+      body {
+        margin: 0;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        min-height: 100svh;
+        background: #18171c;
+        color: #dfdde5;
+        font:
+          16px/1.5 Plex,
+          Helvetica,
+          Arial,
+          sans-serif;
+        text-align: center;
+      }
+      main {
+        width: min(94%, 600px);
+        padding: 24px 0 62px;
+      }
+      h1 {
+        font-size: clamp(25px, 6.6vw, 46px);
+        letter-spacing: -0.04em;
+        font-weight: 400;
+        line-height: 1.13;
+        margin: 0;
+      }
+      svg {
+        width: min(95%, 440px);
+        display: block;
+        margin: 0 auto 18px;
+        overflow: visible;
+      }
+      p {
+        color: #aaa5b6;
+        margin: 24px 0 30px;
+      }
+      a {
+        color: #c4b4ff;
+        text-decoration: underline dashed 1px;
+        text-underline-offset: 5px;
+        padding: 12px;
+      }
+      a:hover,
+      a:focus-visible {
+        color: white;
+      }
+      @media (hover: hover) and (pointer: fine) {
+        body,
+        a {
+          cursor:
+            url(cursor.png) 4 3,
+            auto;
+        }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .bonds {
+          animation: dissolve 10s ease-in-out infinite;
+        }
+        circle[style] {
+          fill: #18171c;
+          animation: drift 10s var(--lag) ease-in-out infinite;
+        }
+        @keyframes dissolve {
+          0%,
+          15%,
+          97%,
+          100% {
+            opacity: 1;
+          }
+          37%,
+          78% {
+            opacity: 0;
+          }
+        }
+        @keyframes drift {
+          0%,
+          21%,
+          87%,
+          100% {
+            transform: none;
+          }
+          52%,
+          59% {
+            transform: translate(var(--dx), var(--dy));
+          }
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 460 198"
+        fill="none"
+        stroke="#c4b4ff"
+        stroke-width=".9"
+      >
+        <g transform="translate(85 99)">
+          <g class="bonds">
+            <circle r="51" />
+            <path
+              d="M34.00 0.00L17.00 0.00M34.00 0.00L8.50 14.72M34.00 0.00L8.50 -14.72M17.00 29.44L17.00 0.00M17.00 29.44L8.50 14.72M17.00 29.44L-8.50 14.72M-17.00 29.44L8.50 14.72M-17.00 29.44L-8.50 14.72M-17.00 29.44L-17.00 0.00M-34.00 0.00L-8.50 14.72M-34.00 0.00L-17.00 0.00M-34.00 0.00L-8.50 -14.72M-17.00 -29.44L-17.00 0.00M-17.00 -29.44L-8.50 -14.72M-17.00 -29.44L8.50 -14.72M17.00 -29.44L17.00 0.00M17.00 -29.44L-8.50 -14.72M17.00 -29.44L8.50 -14.72M17.00 0.00L8.50 14.72M17.00 0.00L-8.50 14.72M17.00 0.00L-8.50 -14.72M17.00 0.00L8.50 -14.72M8.50 14.72L-8.50 14.72M8.50 14.72L-17.00 0.00M8.50 14.72L8.50 -14.72M-8.50 14.72L-17.00 0.00M-8.50 14.72L-8.50 -14.72M-17.00 0.00L-8.50 -14.72M-17.00 0.00L8.50 -14.72M-8.50 -14.72L8.50 -14.72"
+            />
+          </g>
+          <circle
+            r="2.5"
+            cx="34.00"
+            cy="0.00"
+            style="--dx: 39px; --dy: 0px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="17.00"
+            cy="29.44"
+            style="--dx: -28.8px; --dy: 32.4px; --lag: 0.24s"
+          />
+          <circle
+            r="2.5"
+            cx="-17.00"
+            cy="29.44"
+            style="--dx: 3.4px; --dy: -47.8px; --lag: 0.48s"
+          />
+          <circle
+            r="2.5"
+            cx="-34.00"
+            cy="0.00"
+            style="--dx: 23.7px; --dy: 38.1px; --lag: 0.72s"
+          />
+          <circle
+            r="2.5"
+            cx="-17.00"
+            cy="-29.44"
+            style="--dx: -38.4px; --dy: -8.4px; --lag: 0.96s"
+          />
+          <circle
+            r="2.5"
+            cx="17.00"
+            cy="-29.44"
+            style="--dx: 32.9px; --dy: -25.8px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="17.00"
+            cy="0.00"
+            style="--dx: -10.1px; --dy: 46.4px; --lag: 0.24s"
+          />
+          <circle
+            r="2.5"
+            cx="8.50"
+            cy="14.72"
+            style="--dx: -18px; --dy: -42.6px; --lag: 0.48s"
+          />
+          <circle
+            r="2.5"
+            cx="-8.50"
+            cy="14.72"
+            style="--dx: 36.6px; --dy: 16.5px; --lag: 0.72s"
+          />
+          <circle
+            r="2.5"
+            cx="-17.00"
+            cy="0.00"
+            style="--dx: -36.1px; --dy: 18.3px; --lag: 0.96s"
+          />
+          <circle
+            r="2.5"
+            cx="-8.50"
+            cy="-14.72"
+            style="--dx: 16.5px; --dy: -43.5px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="8.50"
+            cy="-14.72"
+            style="--dx: 11.7px; --dy: 45.8px; --lag: 0.24s"
+          />
+        </g>
+        <g transform="translate(230 99)">
+          <g class="bonds">
+            <circle r="51" />
+            <path
+              d="M-32.50 -23.00L-19.50 -16.00M-19.50 -16.00L-6.50 -23.41M-6.50 -23.41L6.50 -29.97M6.50 -29.97L19.50 -22.18M19.50 -22.18L32.50 -16.07M-32.50 23.00L-19.50 30.00M-19.50 30.00L-6.50 22.59M-6.50 22.59L6.50 16.03M6.50 16.03L19.50 23.82M19.50 23.82L32.50 29.93"
+            />
+          </g>
+          <circle
+            r="2.5"
+            cx="-32.50"
+            cy="-23.00"
+            style="--dx: -5px; --dy: 47.6px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="-19.50"
+            cy="-16.00"
+            style="--dx: -22.4px; --dy: -39.3px; --lag: 0.24s"
+          />
+          <circle
+            r="2.5"
+            cx="-6.50"
+            cy="-23.41"
+            style="--dx: 38.1px; --dy: 10.3px; --lag: 0.48s"
+          />
+          <circle
+            r="2.5"
+            cx="6.50"
+            cy="-29.97"
+            style="--dx: -33.8px; --dy: 24px; --lag: 0.72s"
+          />
+          <circle
+            r="2.5"
+            cx="19.50"
+            cy="-22.18"
+            style="--dx: 11.7px; --dy: -45.8px; --lag: 0.96s"
+          />
+          <circle
+            r="2.5"
+            cx="32.50"
+            cy="-16.07"
+            style="--dx: 16.5px; --dy: 43.5px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="-32.50"
+            cy="23.00"
+            style="--dx: -36px; --dy: -18.3px; --lag: 0.24s"
+          />
+          <circle
+            r="2.5"
+            cx="-19.50"
+            cy="30.00"
+            style="--dx: 36.6px; --dy: -16.4px; --lag: 0.48s"
+          />
+          <circle
+            r="2.5"
+            cx="-6.50"
+            cy="22.59"
+            style="--dx: -18px; --dy: 42.6px; --lag: 0.72s"
+          />
+          <circle
+            r="2.5"
+            cx="6.50"
+            cy="16.03"
+            style="--dx: -10.1px; --dy: -46.4px; --lag: 0.96s"
+          />
+          <circle
+            r="2.5"
+            cx="19.50"
+            cy="23.82"
+            style="--dx: 32.9px; --dy: 25.8px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="32.50"
+            cy="29.93"
+            style="--dx: -38.4px; --dy: 8.3px; --lag: 0.24s"
+          />
+        </g>
+        <g transform="translate(375 99)">
+          <g class="bonds">
+            <circle r="51" />
+            <path
+              d="M0.00 -36.00L35.10 8.01M0.00 -36.00L-35.10 8.01M0.00 -36.00L0.00 -17.50M28.15 -22.45L15.62 32.43M28.15 -22.45L-28.15 -22.45M28.15 -22.45L13.68 -10.91M35.10 8.01L-15.62 32.43M35.10 8.01L17.06 3.89M15.62 32.43L-35.10 8.01M15.62 32.43L7.59 15.77M-15.62 32.43L-28.15 -22.45M-15.62 32.43L-7.59 15.77M-35.10 8.01L-17.06 3.89M-28.15 -22.45L-13.68 -10.91M0.00 -17.50L7.59 15.77M0.00 -17.50L-7.59 15.77M13.68 -10.91L-7.59 15.77M13.68 -10.91L-17.06 3.89M17.06 3.89L-17.06 3.89M17.06 3.89L-13.68 -10.91M7.59 15.77L-13.68 -10.91"
+            />
+          </g>
+          <circle
+            r="2.5"
+            cx="0.00"
+            cy="-36.00"
+            style="--dx: -37.7px; --dy: -12.3px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="28.15"
+            cy="-22.45"
+            style="--dx: 34.5px; --dy: -22.3px; --lag: 0.24s"
+          />
+          <circle
+            r="2.5"
+            cx="35.10"
+            cy="8.01"
+            style="--dx: -13.2px; --dy: 45.2px; --lag: 0.48s"
+          />
+          <circle
+            r="2.5"
+            cx="15.62"
+            cy="32.43"
+            style="--dx: -15px; --dy: -44.3px; --lag: 0.72s"
+          />
+          <circle
+            r="2.5"
+            cx="-15.62"
+            cy="32.43"
+            style="--dx: 35.4px; --dy: 20.2px; --lag: 0.96s"
+          />
+          <circle
+            r="2.5"
+            cx="-35.10"
+            cy="8.01"
+            style="--dx: -37.2px; --dy: 14.5px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="-28.15"
+            cy="-22.45"
+            style="--dx: 19.4px; --dy: -41.6px; --lag: 0.24s"
+          />
+          <circle
+            r="2.5"
+            cx="0.00"
+            cy="-17.50"
+            style="--dx: 8.5px; --dy: 46.8px; --lag: 0.48s"
+          />
+          <circle
+            r="2.5"
+            cx="13.68"
+            cy="-10.91"
+            style="--dx: -32px; --dy: -27.5px; --lag: 0.72s"
+          />
+          <circle
+            r="2.5"
+            cx="17.06"
+            cy="3.89"
+            style="--dx: 38.7px; --dy: -6.4px; --lag: 0.96s"
+          />
+          <circle
+            r="2.5"
+            cx="7.59"
+            cy="15.77"
+            style="--dx: -25px; --dy: 36.8px; --lag: 0s"
+          />
+          <circle
+            r="2.5"
+            cx="-7.59"
+            cy="15.77"
+            style="--dx: -1.8px; --dy: -48px; --lag: 0.24s"
+          />
+          <circle
+            r="2.5"
+            cx="-17.06"
+            cy="3.89"
+            style="--dx: 27.6px; --dy: 33.9px; --lag: 0.48s"
+          />
+          <circle
+            r="2.5"
+            cx="-13.68"
+            cy="-10.91"
+            style="--dx: -39px; --dy: -2px; --lag: 0.72s"
+          />
+        </g>
+      </svg>
+      <h1>Nothing is lost.<br />Everything is transformed.</h1>
+      <p>404 · Matter not found.</p>
+      <a href="index.html">← Return to index</a>
+    </main>
+  </body>
+</html>
